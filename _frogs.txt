@@ -1,0 +1,16 @@
+(frogid, name_de, name_lat, appearance, habitat, lifespan, jump_distance, size, weight, breeding_season, distribution, is_toxic, rareid)
+
+frogid INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+name_de TEXT NOT NULL,
+name_lat TEXT NOT NULL,
+appearance TEXT NOT NULL,
+habitat TEXT NOT NULL,
+humidid INTEGER,
+lifespan INTEGER NOT NULL,
+jump_distance REAL NOT NULL,
+size REAL NOT NULL,
+weight REAL NOT NULL,
+breeding_season TEXT NOT NULL,
+distribution TEXT NOT NULL,
+is_toxic INTEGER NOT NULL DEFAULT 0 CHECK(is_toxic IN (0,1)),
+rareid INTEGER,

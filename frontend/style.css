@@ -1,0 +1,154 @@
+/* ---------------- BASE ---------------- */
+body {
+  font-family: "Comic Sans MS", "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #ffe4f2, #e0f7ff);
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #ff6fb5;
+}
+
+/* ---------------- TOP BAR ---------------- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 400px;
+  margin: 10px auto;
+}
+
+#humidityDisplay {
+  font-weight: bold;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ---------------- GRID ---------------- */
+.card-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* ---------------- CARD ---------------- */
+.card {
+  position: relative;
+  width: 222px;
+  height: 318px;
+  cursor: pointer;
+}
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+/* BACK hidden */
+.back {
+  display: none;
+}
+
+.card.flipped .front {
+  display: none;
+}
+
+.card.flipped .back {
+  display: block;
+}
+
+/* ---------------- BASE DESIGN ---------------- */
+.card-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+/* ---------------- FROG IMAGE ---------------- */
+.frog-image {
+  position: absolute;
+  top: 19px;   /* ✅ tiefer setzen */
+  left: 21px;
+
+  width: 180px;
+  height: 150px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 18px; /* leicht runder → passt besser zu deinem Frame */
+  z-index: 2;
+}
+
+/* ---------------- TEXT ---------------- */
+.frog-name {
+  position: absolute;
+  top: 185px;
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+  color: #444;
+  z-index: 3;
+}
+
+.quote {
+  position: absolute;
+  top: 210px;
+  left: 21px;
+  width: 180px;
+  font-size: 12px;
+  text-align: center;
+  padding: 5px;
+  color: #555;
+  z-index: 3;
+}
+
+/* ---------------- ICON OVERLAY ---------------- */
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5; /* GANZ OBEN */
+  pointer-events: none;
+}
+
+/* ---------------- BACK TEXT ---------------- */
+.back-text {
+  position: absolute;
+  top: 55px;
+  left: 31px;
+  width: 160px;
+  font-size: 13px;
+  color: #446655;
+  line-height: 1.4;
+  z-index: 3;
+}
+
+/* ---------------- BUTTON ---------------- */
+.generate-container {
+  margin-top: 20px;
+}
+
+button {
+  background: #ffb3d9;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(255, 182, 193, 0.6);
+}
+
+button:hover {
+  background: #ff80c0;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Frog Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Frog Library</h1>
+
+<div id="libraryContainer" class="card-container"></div>
+
+<script type="module">
+import { fetchFrogs } from "./api.js";
+import { createCard } from "./card.js";
+
+const container = document.getElementById("libraryContainer");
+
+const frogs = await fetchFrogs();
+
+frogs.forEach(frog => {
+  container.appendChild(createCard(frog, null, 2000)); // dummy humidity
+});
+</script>
+
+</body>
+</html>

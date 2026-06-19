@@ -1,0 +1,37 @@
+froscharten
+	-Name
+	-lat Name
+	-aussehen
+	-giftig?
+	-lebensraum
+
+random quotes
+	-inspirational
+	-silly
+	-motivational
+
+
+froggyquotes
+
+|-backend
+| |-api.py
+| |-config.py
+| |-data.py
+| |-__init__.py
+|
+|-frontend
+| |-index.html
+| |-frogs.html
+| |-quotes.html
+| |-config.js
+|
+|-.env
+|-frogs.db
+|-quotes.db 			
+|-Dockerfile
+|-froggyquotes.txt
+
+
+gezielt nach fröschen suchen
+quotes filtern
+froschbilder mit süßem rahmen

@@ -1,0 +1,5 @@
+presentation
+
+backend = fastAPI API, SQLite DB, uvicorn Server; Arduino für ESP32 und yl-69
+
+struggle: Treiber, Arduino Updates, ESP32 libs runterladen
